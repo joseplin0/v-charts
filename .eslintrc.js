@@ -2,17 +2,17 @@
 
 module.exports = {
   root: true,
-  parser: 'babel-eslint',
+  // parser: '@babel/eslint-parser',
   parserOptions: {
     sourceType: 'module'
   },
   env: {
-    browser: true,
+    browser: true
   },
   extends: 'standard',
-  plugins: [
-    'html'
-  ],
+  // plugins: [
+  //   'html'
+  // ],
   rules: {
     'no-mixed-operators': 'off'
   }

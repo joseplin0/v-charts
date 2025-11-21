@@ -5,7 +5,6 @@
 #### 百度地图
 
 <vuep template="#simple-bmap"></vuep>
-
 <script v-pre type="text/x-template" id="simple-bmap">
 <template>
   <ve-bmap
@@ -43,6 +42,7 @@
   }
 </script>
 </script>
+
 
 #### 高德地图
 
